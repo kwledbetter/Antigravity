@@ -1,0 +1,22 @@
+# PlatformIO build & dependency caches
+.pio/
+**/.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
+
+# KiCad temporary, autosave, and backup files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*~
+_autosave-*
+*.tmp
+*.lck
+*-backups/
+
+# OS & secrets
+Thumbs.db
+desktop.ini
+.env
+*.secret
